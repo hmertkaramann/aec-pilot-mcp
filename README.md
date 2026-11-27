@@ -9,6 +9,7 @@
   <img alt="Apps" src="https://img.shields.io/badge/Autodesk-9%20apps-021E45">
   <img alt="MCP Registry" src="https://img.shields.io/badge/MCP%20Registry-com.aecpilot%2Faec--pilot-5b9bf0">
   <img alt="License" src="https://img.shields.io/badge/license-commercial%20(14--day%20free%20trial)-informational">
+  <a href="https://glama.ai/mcp/servers/hmertkaramann/aec-pilot-mcp"><img alt="AEC Pilot MCP server on Glama" src="https://glama.ai/mcp/servers/hmertkaramann/aec-pilot-mcp/badges/score.svg"></a>
 </p>
 
 ---
